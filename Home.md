@@ -1,3 +1,2 @@
-![README.png](img)
 ScreenShot
 
